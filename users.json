@@ -1,0 +1,56 @@
+{
+  "liorman": {
+    "username": "liorman",
+    "passHash": "e4b3c4991da676e49c9c491ad9f06818e3a89fe77d046672aae9d2162e00da81",
+    "coins": 4950,
+    "inventory": [
+      "SwordOfFire",
+      "GoldShield",
+      "DiamondHelmet",
+      "MagicCape",
+      "RoyalHat",
+      "GalaxyShirt",
+      "ForestShirt",
+      "ShadowPants",
+      "SkyPants",
+      "HairShortBrown",
+      "HairLongBrown",
+      "HairSpikyBlue",
+      "SpiderManMask"
+    ],
+    "clothes": {
+      "shirt": "GalaxyShirt",
+      "pants": "StarterPants",
+      "shoes": null,
+      "hair": "HairSpikyBlue",
+      "hat": null
+    }
+  },
+  "lior": {
+    "username": "lior",
+    "passHash": "e4b3c4991da676e49c9c491ad9f06818e3a89fe77d046672aae9d2162e00da81",
+    "coins": 400,
+    "inventory": [
+      "MagicCape"
+    ],
+    "clothes": {
+      "shirt": "StarterShirt",
+      "pants": null,
+      "shoes": null,
+      "cape": "MagicCape",
+      "hat": "StarterHat"
+    }
+  },
+  "shon1": {
+    "username": "shon1",
+    "passHash": "e4b3c4991da676e49c9c491ad9f06818e3a89fe77d046672aae9d2162e00da81",
+    "coins": 1200,
+    "inventory": [],
+    "clothes": {
+      "shirt": "StarterShirt",
+      "pants": "StarterPants",
+      "shoes": null,
+      "hat": "StarterHat"
+    }
+  }
+}
